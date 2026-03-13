@@ -1,0 +1,10 @@
+{
+  "name": "sudani-cairo-demo",
+  "version": "0.1.0",
+  "description": "Simple Express server for Termux demo",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "author": "moheynasir-ctrl",
+  "license": "MIT",
+  "dependencies": { "express": "^4.18.2" }
+}
